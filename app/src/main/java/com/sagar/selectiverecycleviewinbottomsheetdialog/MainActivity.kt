@@ -40,6 +40,10 @@ class MainActivity : AppCompatActivity(), CustomBottomSheetDialogInterface {
             insets
         }
 
+        binding.toolbar.setNavigationOnClickListener {
+            finish()
+        }
+
         //todo update description about the library text inside layout here
 
         binding.btnRole.setOnClickListener {
