@@ -14,4 +14,6 @@ dependencyResolutionManagement {
 }
 rootProject.name = "SelectiveRecycleViewInBottomSheetDialog"
 include ':app'
+include ':core'
 include ':SelectiveRecycleViewInBottonSheetDialog'
+include ':compose'

@@ -28,8 +28,9 @@ class CustomBottomSheetDialogLambdaFragment(
     private val selectionList: ArrayList<SelectionListObject> = ArrayList(),
     private val isMultiSelectAllowed: Boolean = false,
     private val showSearch: Boolean = false,
-    private val searchHint: String = "Search here",
+    private val searchHint: String? = null,
     private val showDragHandle: Boolean = true,
+    private val showCountText: Boolean = false,
     private val onApplyClicked: () -> Unit
 ) : BottomSheetDialogFragment(), OnFilterResultListener {
 
@@ -79,7 +80,9 @@ class CustomBottomSheetDialogLambdaFragment(
             emptyList.isVisible = selectionList.isEmpty()
             searchView.isVisible = showSearch && selectionList.isNotEmpty()
             dragHandle.isVisible = showDragHandle
-            etSearch.hint = searchHint
+            etSearch.hint = searchHint ?: "Search here"
+            txtCount.isVisible = showCountText
+            if (txtCount.isVisible) txtCount.text = selectionList.size.toString()
 
             //drag handle color options -> colorSurfaceContainerHighest | colorOnSurfaceVariant->
             // search box background color options -> ?colorSurfaceContainerLowest | ?colorSurfaceContainerHigh

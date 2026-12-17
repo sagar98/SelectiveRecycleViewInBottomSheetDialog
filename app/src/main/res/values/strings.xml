@@ -1,5 +1,7 @@
 <resources>
     <string name="app_name">SelectiveRecycleViewInBottomSheetDialog</string>
-    <string name="title">Selective RecycleView using BottomSheetDialog Demo</string>
-    <string name="description_message">This Android library provides a bottom sheet interface with a RecyclerView to display a list of selectable items. It supports both single and multi-selection modes, accepts a list of options via the SelectionListObject type, and includes built-in features like \'Select All\', \'Clear All\', and a search option to filter items.</string>
+    <string name="description_message">This Android library provides a bottom sheet interface with a RecyclerView or Compose LazyColumn to display a list of selectable items. It supports both single and multi-selection modes, accepts options via SelectionListObject or generic models, and includes built-in features like \'Select All\', \'Clear All\', and a search option to filter items.</string>
+    <string name="view_description_message">This screen demonstrates the XML Views artifact (:SelectiveRecycleViewInBottonSheetDialog) using BottomSheetDialogFragment and RecyclerView with single-select, multi-select, debounced search, Select All / Clear All, and empty state.</string>
+    <string name="view_demo_title">View BottomSheet Demo</string>
+    <string name="navigate_back">Back</string>
 </resources>
